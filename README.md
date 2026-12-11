@@ -18,6 +18,7 @@ A comprehensive collection of free TTS solutions for developers, content creator
 ### General & AI-Powered Voice Generators
 
 - [ElevenLabs](https://elevenlabs.io/) - AI-powered TTS with natural voices and voice cloning. Free tier: 10,000 characters per month.
+- [Fine Voice](https://finevoice.org/ai-voice-generator) - Free online AI text-to-speech and multilingual voice generator with instant downloads and no sign-up required.
 - [Natural Reader](https://www.naturalreaders.com/) - High-quality TTS with natural-sounding voices. Free tier: Unlimited use of free voices, 20 minutes/day with premium voices.
 - [Play.ht](https://play.ht/) - Advanced AI TTS with 600+ voices across 60+ languages. Free tier: 5,000 words per month, requires attribution.
 - [Murf.ai](https://murf.ai/) - AI voice generator with studio-quality voices. Free tier: 10 minutes of voice generation, no downloads.
