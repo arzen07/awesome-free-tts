@@ -54,6 +54,7 @@ A comprehensive collection of free TTS solutions for developers, content creator
 - [Flite](http://www.festvox.org/flite/) - Lightweight speech synthesis engine. Written in C, MIT-like License.
 - [MaryTTS](https://github.com/marytts/marytts) - Modular open-source platform for multilingual TTS. Written in Java, LGPL-3.0-or-later License.
 - [say.js](https://github.com/Marak/say.js) - Node.js library for text-to-speech with cross-platform support. Written in JavaScript, MIT License.
+- [AudioSmith](https://actnow.dev/audiosmith) - Free, open-source native macOS desktop studio for offline neural TTS, voice cloning, and multi-track dubbing on Apple Silicon ([GitHub](https://github.com/hehehai/AudioSmith)).
 
 ## API Services
 
